@@ -1,0 +1,25 @@
+# 编译产物（Makefile 生成的可执行文件）
+main
+main-debug
+*.exe
+*.o
+*.obj
+*.out
+*.gch
+*.pch
+*.dSYM/
+*.ilk
+*.pdb
+
+# Replit / 语言服务器缓存
+.ccls-cache/
+.config
+compile_commands.json
+
+# 编辑器与系统
+.vscode/
+.idea/
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
